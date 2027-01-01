@@ -26,13 +26,13 @@ description='''${mod_description}'''
 [[dependencies.${mod_id}]]
     modId="mutil"
     type="required"
-    versionRange="[7.0.0,)"
+    versionRange="[7.0.0,8.0)"
     ordering="AFTER"
     side="CLIENT"
 
 [[dependencies.${mod_id}]]
     modId="tetra"
     type="required"
-    versionRange="[7.0.0,)"
+    versionRange="[7.0.0,8.0)"
     ordering="AFTER"
     side="CLIENT"
